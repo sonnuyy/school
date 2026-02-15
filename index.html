@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Средња туристичка школа</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="#naslovna" class="logo-link">
+                        <h2>Средња туристичка школа</h2>
+                    </a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#naslovna" class="active">НАСЛОВНА</a></li>
+                    <li><a href="#skola">ШКОЛА</a></li>
+                    <li><a href="#kolektiv">КОЛЕКТИВ</a></li>
+                    <li><a href="#informacije">ИНФОРМАЦИЈЕ</a></li>
+                    <li><a href="#galerija">ГАЛЕРИЈА</a></li>
+                    <li><a href="#kontakt">КОНТАКТ</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="naslovna">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Средња туристичка школа</h1>
+                <p class="hero-subtitle">Прва туристичка школа у Србији</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcements Section -->
+    <section class="announcements">
+        <div class="container">
+            <h2 class="section-title">ОБАВЕШТЕЊА</h2>
+            <div class="announcements-grid">
+                <div class="announcement-card">
+                    <div class="announcement-date">27.01.2026</div>
+                    <h3>ОБАВЕШТЕЊЕ ЗА МАТУРСКИ И ЗАВРШНИ ИСПИТ У ЈАНУАРСКО-ФЕБРУАРСКОМ РОКУ 2025</h3>
+                </div>
+                <div class="announcement-card">
+                    <div class="announcement-date">12.01.2026</div>
+                    <h3>РАСПОРЕД ПОЛАГАЊА ИСПИТА ЗА ВАНРЕДНЕ УЧЕНИКЕ</h3>
+                </div>
+                <div class="announcement-card">
+                    <div class="announcement-date">18.12.2025</div>
+                    <h3>ОБАВЕШТЕЊЕ ЗА ЈАНУАРСКО-ФЕБРУАРСКИ ИСПИТНИ РОК</h3>
+                </div>
+                <div class="announcement-card">
+                    <div class="announcement-date">24.08.2025</div>
+                    <h3><a href="announcement-detail.html" class="announcement-link">ОБАВЕШТЕЊЕ О ПОЧЕТКУ НАСТАВЕ У ШКОЛСКОЈ 2025-2026</a></h3>
+                    <div class="read-more">
+                        <a href="announcement-detail.html" class="btn-outline">Прочитај више →</a>
+                    </div>
+                </div>
+            </div>
+            <button class="btn-secondary">ПРИКАЖИ СВЕ ВЕСТИ</button>
+        </div>
+    </section>
+
+    <!-- Electronic Diary Section -->
+    <section class="electronic-diary">
+        <div class="container">
+            <div class="diary-card">
+                <div class="diary-icon">📚</div>
+                <h2>ЕЛЕКТРОНСКИ ДНЕВНИК</h2>
+                <p>Оцене на клик од Вас</p>
+                <div class="diary-buttons">
+                    <a href="https://moj.esdnevnik.rs/login" target="_blank" class="btn-primary">ЗА РОДИТЕЉЕ И УЧЕНИКЕ</a>
+                    <a href="https://esdnevnik.rs/" target="_blank" class="btn-primary">ЗА НАСТАВНИКЕ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educational Profiles Section -->
+    <section class="profiles" id="skola">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ОБРАЗОВНИ ПРОФИЛИ</h2>
+                <p class="section-subtitle">Сигурна будућност</p>
+            </div>
+            <div class="profiles-grid">
+                <div class="profile-card">
+                    <div class="profile-icon">🌍</div>
+                    <h3>ТУРИСТИЧКИ ТЕХНИЧАР</h3>
+                    <p>Стручни профил за будућност у туризму</p>
+                    <a href="tourist-technician.html" class="btn-outline">САЗНАЈТЕ ВИШЕ →</a>
+                </div>
+                <div class="profile-card">
+                    <div class="profile-icon">👨‍🍳</div>
+                    <h3>КУВАР</h3>
+                    <p>Уметност кулинарства и гастрономије</p>
+                    <a href="cook.html" class="btn-outline">САЗНАЈТЕ ВИШЕ →</a>
+                </div>
+                <div class="profile-card">
+                    <div class="profile-icon">🍽️</div>
+                    <h3>КУЛИНАРСКИ ТЕХНИЧАР</h3>
+                    <p>Професионална кулинарска обука</p>
+                    <a href="culinary-technician.html" class="btn-outline">САЗНАЈТЕ ВИШЕ →</a>
+                </div>
+                <div class="profile-card">
+                    <div class="profile-icon">🏨</div>
+                    <h3>ХОТЕЛИЈЕРСКО РЕСТОРАТЕРСКИ ТЕХНИЧАР</h3>
+                    <p>Менаџмент у хотелијерству и ресторанству</p>
+                    <a href="hotel-restaurant-technician.html" class="btn-outline">САЗНАЈТЕ ВИШЕ →</a>
+                </div>
+                <div class="profile-card">
+                    <div class="profile-icon">🍸</div>
+                    <h3>КОНОБАР</h3>
+                    <p>Професионална обука за баре и ресторане</p>
+                    <a href="bartender.html" class="btn-outline">САЗНАЈТЕ ВИШЕ →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collective Section -->
+    <section class="collective" id="kolektiv">
+        <div class="container">
+            <h2 class="section-title">КОЛЕКТИВ</h2>
+            <p class="section-subtitle">Наш професионални тим</p>
+            <div class="collective-tabs">
+                <button class="tab-btn active" data-tab="director">Директор</button>
+                <button class="tab-btn" data-tab="teachers">Наставници</button>
+                <button class="tab-btn" data-tab="staff">Стручни сарадници</button>
+                <button class="tab-btn" data-tab="administration">Администрација</button>
+            </div>
+            <div class="tab-content active" id="director">
+                <div class="collective-grid">
+                    <div class="collective-card">
+                        <div class="collective-avatar">👤</div>
+                        <h3>Директор школе</h3>
+                        <p class="collective-role">Директор</p>
+                        <p class="collective-info">Води школу са искуством и посвећеношћу, осигуравајући висок квалитет образовања.</p>
+                        <div class="collective-contact">
+                            <p><strong>Е-пошта:</strong> director@turistickaskola.edu.rs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="teachers">
+                <div class="collective-grid">
+                    <div class="collective-card">
+                        <div class="collective-avatar">👨‍🏫</div>
+                        <h3>Проф. Име Презиме</h3>
+                        <p class="collective-role">Наставник туризма</p>
+                        <p class="collective-info">Специјалиста за туристичке дестинације и менаџмент.</p>
+                    </div>
+                    <div class="collective-card">
+                        <div class="collective-avatar">👩‍🏫</div>
+                        <h3>Проф. Име Презиме</h3>
+                        <p class="collective-role">Наставник кулинарства</p>
+                        <p class="collective-info">Експерт за кулинарске технике и гастрономију.</p>
+                    </div>
+                    <div class="collective-card">
+                        <div class="collective-avatar">👨‍🏫</div>
+                        <h3>Проф. Име Презиме</h3>
+                        <p class="collective-role">Наставник хотелијерства</p>
+                        <p class="collective-info">Специјалиста за хотелијерски менаџмент и услуге.</p>
+                    </div>
+                    <div class="collective-card">
+                        <div class="collective-avatar">👩‍🏫</div>
+                        <h3>Проф. Име Презиме</h3>
+                        <p class="collective-role">Наставник страних језика</p>
+                        <p class="collective-info">Предаје енглески, немачки и друге стране језике.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="staff">
+                <div class="collective-grid">
+                    <div class="collective-card">
+                        <div class="collective-avatar">👨‍💼</div>
+                        <h3>Име Презиме</h3>
+                        <p class="collective-role">Педагошки саветник</p>
+                        <p class="collective-info">Пружа подршку ученицима и родитељима.</p>
+                    </div>
+                    <div class="collective-card">
+                        <div class="collective-avatar">👩‍💼</div>
+                        <h3>Име Презиме</h3>
+                        <p class="collective-role">Школски психолог</p>
+                        <p class="collective-info">Пружа психолошку подршку ученицима.</p>
+                    </div>
+                    <div class="collective-card">
+                        <div class="collective-avatar">👨‍💼</div>
+                        <h3>Име Презиме</h3>
+                        <p class="collective-role">Библиотекар</p>
+                        <p class="collective-info">Управља школском библиотеком и ресурсима.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="administration">
+                <div class="collective-grid">
+                    <div class="collective-card">
+                        <div class="collective-avatar">👩‍💼</div>
+                        <h3>Име Презиме</h3>
+                        <p class="collective-role">Секретар</p>
+                        <p class="collective-info">Управља административним пословима школе.</p>
+                    </div>
+                    <div class="collective-card">
+                        <div class="collective-avatar">👨‍💼</div>
+                        <h3>Име Презиме</h3>
+                        <p class="collective-role">Економиста</p>
+                        <p class="collective-info">Води финансијске послове школе.</p>
+                    </div>
+                    <div class="collective-card">
+                        <div class="collective-avatar">👨‍🔧</div>
+                        <h3>Име Презиме</h3>
+                        <p class="collective-role">Техничар</p>
+                        <p class="collective-info">Одржава техничку опремљеност школе.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Information Section -->
+    <section class="information" id="informacije">
+        <div class="container">
+            <h2 class="section-title">ИНФОРМАЦИЈЕ</h2>
+            <div class="information-grid">
+                <div class="info-card">
+                    <div class="info-icon">📅</div>
+                    <h3>ШКОЛСКИ КАЛЕНДАР</h3>
+                    <p>Преглед важних датума, празника и догађаја у току школске године.</p>
+                    <div class="info-content">
+                        <div class="calendar-item">
+                            <div class="calendar-date">
+                                <span class="day">01</span>
+                                <span class="month">СЕП</span>
+                            </div>
+                            <div class="calendar-text">
+                                <strong>Почетак школске године</strong>
+                                <p>Почетак наставе за све разреде</p>
+                            </div>
+                        </div>
+                        <div class="calendar-item">
+                            <div class="calendar-date">
+                                <span class="day">15</span>
+                                <span class="month">ОКТ</span>
+                            </div>
+                            <div class="calendar-text">
+                                <strong>Средње школско веће</strong>
+                                <p>Састанак средњeг школског већа</p>
+                            </div>
+                        </div>
+                        <div class="calendar-item">
+                            <div class="calendar-date">
+                                <span class="day">20</span>
+                                <span class="month">ДЕЦ</span>
+                            </div>
+                            <div class="calendar-text">
+                                <strong>Зимски распуст</strong>
+                                <p>Почетак зимског распуста</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-outline">ПРИКАЖИ ПУНИ КАЛЕНДАР</button>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📋</div>
+                    <h3>ВАЖНЕ ИНФОРМАЦИЈЕ</h3>
+                    <p>Актуелне информације за ученике и родитеље.</p>
+                    <div class="info-content">
+                        <ul class="info-list">
+                            <li>✓ Правилник о понашању ученика</li>
+                            <li>✓ Правилник о оценивању</li>
+                            <li>✓ Информације о стипендијама</li>
+                            <li>✓ Правилник о практичној настави</li>
+                            <li>✓ Безбедност и заштита ученика</li>
+                            <li>✓ Информације о здравственом осигурању</li>
+                        </ul>
+                    </div>
+                    <button class="btn-outline">ПРИКАЖИ СВЕ ИНФОРМАЦИЈЕ</button>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⏰</div>
+                    <h3>РАСПОРЕД ПРАКТИЧНЕ НАСТАВЕ</h3>
+                    <p>Распоред практичне наставе по одељењима.</p>
+                    <div class="info-content">
+                        <div class="schedule-table">
+                            <div class="schedule-row">
+                                <span class="schedule-day">Понедељак</span>
+                                <span class="schedule-time">08:00 - 14:00</span>
+                            </div>
+                            <div class="schedule-row">
+                                <span class="schedule-day">Уторак</span>
+                                <span class="schedule-time">08:00 - 14:00</span>
+                            </div>
+                            <div class="schedule-row">
+                                <span class="schedule-day">Среда</span>
+                                <span class="schedule-time">08:00 - 14:00</span>
+                            </div>
+                            <div class="schedule-row">
+                                <span class="schedule-day">Четвртак</span>
+                                <span class="schedule-time">08:00 - 14:00</span>
+                            </div>
+                            <div class="schedule-row">
+                                <span class="schedule-day">Петак</span>
+                                <span class="schedule-time">08:00 - 13:00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-outline">ПРИКАЖИ ДЕТАЉАН РАСПОРЕД</button>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">👥</div>
+                    <h3>ВАНРЕДНИ УЧЕНИЦИ</h3>
+                    <p>Информације за ванредне ученике.</p>
+                    <div class="info-content">
+                        <ul class="info-list">
+                            <li>✓ Распоред испита</li>
+                            <li>✓ Услови полагања</li>
+                            <li>✓ Неопходна документација</li>
+                            <li>✓ Контакт за упите</li>
+                        </ul>
+                    </div>
+                    <button class="btn-outline">ВИШЕ ИНФОРМАЦИЈА</button>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🏆</div>
+                    <h3>УСПЕСИ</h3>
+                    <p>Признања и успеси наших ученика и школе.</p>
+                    <div class="info-content">
+                        <div class="achievement-item">
+                            <strong>2025 - Прво место на такмичењу</strong>
+                            <p>Национално такмичење у туризму</p>
+                        </div>
+                        <div class="achievement-item">
+                            <strong>2024 - Признање за иновације</strong>
+                            <p>Међународни пројекат ERASMUS+</p>
+                        </div>
+                        <div class="achievement-item">
+                            <strong>2024 - Најбољи млади кувар</strong>
+                            <p>Регионално такмичење у кулинарству</p>
+                        </div>
+                    </div>
+                    <button class="btn-outline">ПРИКАЖИ СВЕ УСПЕХЕ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Achievements Section -->
+    <section class="sports">
+        <div class="container">
+            <div class="sports-card">
+                <div class="sports-content">
+                    <h2>СПОРТСКИ УСПЕСИ</h2>
+                    <p class="sports-subtitle">Инспирација која не престаје</p>
+                    <p>Наши ученици постижу изузетне резултате у различитим спортским дисциплинама, представљајући школу са поносом и одговорношћу.</p>
+                </div>
+                <div class="sports-image">
+                    <div class="sports-placeholder">🏆</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="galerija">
+        <div class="container">
+            <h2 class="section-title">ГАЛЕРИЈА</h2>
+            <p class="section-subtitle">Одаберите албум из листе</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">📷</div>
+                    <h4>Албум 1</h4>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">📷</div>
+                    <h4>Албум 2</h4>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">📷</div>
+                    <h4>Албум 3</h4>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">📷</div>
+                    <h4>Албум 4</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="history">
+        <div class="container">
+            <div class="history-card">
+                <h2>ИСТОРИЈАТ</h2>
+                <p>То је прва туристичка школа у Србији</p>
+                <p class="history-text">Наша школа има дугу и богату традицију у образовању стручњака за туризам и хотелијерство. Кроз године смо оформили генерације успешних професионалаца који су својим радом допринели развоју туристичке индустрије.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <h2 class="section-title">КОНТАКТИРАЈТЕ СРЕДЊУ ТУРИСТИЧКУ ШКОЛУ</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>КОНТАКТ</h3>
+                    <p>За све информације обратите се контакт служби СРЕДЊЕ ТУРИСТИЧКЕ ШКОЛЕ</p>
+                    <p class="contact-info"><strong>Телефон:</strong> 011 2607 200</p>
+                    <p class="contact-info"><strong>Е-пошта:</strong> info@turistickaskola.edu.rs</p>
+                    <div class="contact-buttons">
+                        <button class="btn-primary">Позови</button>
+                        <button class="btn-primary">Пошаљи е-писмо</button>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>ЛОКАЦИЈА</h3>
+                    <p>Пронађите средњу туристичку школу</p>
+                    <p class="contact-info"><strong>Адреса:</strong> Нови Београд, Отона Жупанчича 4</p>
+                    <button class="btn-primary">Погледај мапу</button>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📋</div>
+                    <h3>ЈАВНЕ НАБАВКЕ</h3>
+                    <p>Позиви, конкурсна документација, одлуке, обавештења</p>
+                    <button class="btn-primary">Погледај набавке</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Школа</h4>
+                    <ul>
+                        <li><a href="#skola">Историјат</a></li>
+                        <li><a href="#skola">Школа данас</a></li>
+                        <li><a href="#skola">Реч директора</a></li>
+                        <li><a href="#skola">Међународна сарадња</a></li>
+                        <li><a href="#skola">Сарадња са привредом</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Информације</h4>
+                    <ul>
+                        <li><a href="#informacije">Школски календар</a></li>
+                        <li><a href="#informacije">Важне информације</a></li>
+                        <li><a href="#informacije">Распоред практичне наставе</a></li>
+                        <li><a href="#informacije">Ванредни ученици</a></li>
+                        <li><a href="#informacije">Успеси</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Странице</h4>
+                    <ul>
+                        <li><a href="#naslovna">Насловна</a></li>
+                        <li><a href="#skola">Школа</a></li>
+                        <li><a href="#kolektiv">Колектив</a></li>
+                        <li><a href="#informacije">Информације</a></li>
+                        <li><a href="#galerija">Галерија</a></li>
+                        <li><a href="#kontakt">Контакт</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Средња туристичка школа - Сва права задржана.</p>
+                <p>Израда сајта: Кио д.о.о.</p>
+                <div class="footer-links">
+                    <a href="#">Услови коришћења</a>
+                    <a href="#">Импресум</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
